@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-banner.jpg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-banner.jpg">
-  <img alt="Zubayd Hossain — Android & Full-Stack Software Developer" src="./assets/hero-banner.png" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./hero-banner.jpg">
+  <source media="(prefers-color-scheme: light)" srcset="./hero-banner.jpg">
+  <img alt="Zubayd Hossain — Android & Full-Stack Software Developer" src="./hero-banner.jpg" width="100%">
 </picture>
 
 <br>
@@ -46,9 +46,9 @@ I value disciplined engineering over superficial complexity: predictable resourc
 * **Repository:** [`Zubayd-Hossain/HisabX`](https://github.com/Zubayd-Hossain/HisabX)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hisabx-showcase.jpg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hisabx-showcase.jpg">
-  <img alt="HisabX Android POS and Accounting Interface" src="./assets/hisabx-showcase.jpg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./hisabx-showcase.jpg">
+  <source media="(prefers-color-scheme: light)" srcset="./hisabx-showcase.jpg">
+  <img alt="HisabX Android POS and Accounting Interface" src="./hisabx-showcase.jpg" width="100%">
 </picture>
 
 <br>
@@ -62,12 +62,12 @@ I value disciplined engineering over superficial complexity: predictable resourc
   * Real-time state synchronization via Firebase Realtime Database to keep stock records current across connected views.
   * Clean XML interfaces engineered for rapid daily entry, consistent ID conventions, and minimal operational friction.
 * **Stack:** `Java` · `XML` · `Firebase Realtime Database` · `Android Studio`
-* **Repository:** [`https://github.com/Zubayd-Hossain`](https://github.com/Zubayd-Hossain) *(Pin the dedicated repository directly once published or renamed on GitHub)*
+* **Repository:** [`https://github.com/Zubayd-Hossain`](https://github.com/Zubayd-Hossain)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/inventory-system-showcase.jpg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/inventory-system-showcase.jpg">
-  <img alt="Android Inventory, Sales, and Purchase Management Interface" src="./assets/inventory-system-showcase.jpg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./inventory-system-showcase.jpg">
+  <source media="(prefers-color-scheme: light)" srcset="./inventory-system-showcase.jpg">
+  <img alt="Android Inventory, Sales, and Purchase Management Interface" src="./inventory-system-showcase.jpg" width="100%">
 </picture>
 
 ---
