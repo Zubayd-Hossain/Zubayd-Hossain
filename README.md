@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-banner.png">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-banner.png">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-banner.jpg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-banner.jpg">
   <img alt="Zubayd Hossain — Android & Full-Stack Software Developer" src="./assets/hero-banner.png" width="100%">
 </picture>
 
@@ -46,9 +46,9 @@ I value disciplined engineering over superficial complexity: predictable resourc
 * **Repository:** [`Zubayd-Hossain/HisabX`](https://github.com/Zubayd-Hossain/HisabX)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hisabx-showcase.png">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hisabx-showcase.png">
-  <img alt="HisabX Android POS and Accounting Interface" src="./assets/hisabx-showcase.png" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hisabx-showcase.jpg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hisabx-showcase.jpg">
+  <img alt="HisabX Android POS and Accounting Interface" src="./assets/hisabx-showcase.jpg" width="100%">
 </picture>
 
 <br>
@@ -65,9 +65,9 @@ I value disciplined engineering over superficial complexity: predictable resourc
 * **Repository:** [`https://github.com/Zubayd-Hossain`](https://github.com/Zubayd-Hossain) *(Pin the dedicated repository directly once published or renamed on GitHub)*
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/inventory-system-showcase.png">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/inventory-system-showcase.png">
-  <img alt="Android Inventory, Sales, and Purchase Management Interface" src="./assets/inventory-system-showcase.png" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/inventory-system-showcase.jpg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/inventory-system-showcase.jpg">
+  <img alt="Android Inventory, Sales, and Purchase Management Interface" src="./assets/inventory-system-showcase.jpg" width="100%">
 </picture>
 
 ---
